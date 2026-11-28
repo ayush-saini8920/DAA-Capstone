@@ -29,5 +29,4 @@ No external packages are needed to run the program and tests.
 - charts/: runtime comparison chart
 - Capstone_Report.docx: editable report template
 
-## Important
-This is an educational prototype using sample data, not a live courier system. Runtime values depend on the computer. Rerun performance.py on your own computer. Add your own terminal screenshots to screenshots/ and fill in your details in the report before submission.
+
