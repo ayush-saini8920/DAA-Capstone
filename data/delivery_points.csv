@@ -1,0 +1,10 @@
+point,connected_point,distance_km
+A,B,4
+A,C,2
+A,D,7
+B,C,1
+B,D,5
+B,E,7
+C,D,3
+C,E,6
+D,E,2

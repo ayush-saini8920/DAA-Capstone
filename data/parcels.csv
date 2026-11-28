@@ -1,0 +1,6 @@
+parcel_id,customer,destination,weight_kg,priority,deadline
+P1,Asha,B,3,8,2026-12-02
+P2,Rahul,C,4,10,2026-11-29
+P3,Neha,D,2,5,2026-12-04
+P4,Arjun,E,5,12,2026-11-30
+P5,Priya,B,1,4,2026-12-01
